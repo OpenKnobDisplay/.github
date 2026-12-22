@@ -10,7 +10,7 @@ rotary ring, touch and battery. Everything runs in your local network, without a
 | [SoKnob](https://github.com/OpenKnobDisplay/SoKnob) | Remote for Sonos speakers. Install it with the [web flasher](https://openknobdisplay.github.io/SoKnob/). |
 | [HomeKnob](https://github.com/OpenKnobDisplay/HomeKnob) | Smart home control: lights, blinds, heating, scenes, energy and meters. Install it with the [web flasher](https://openknobdisplay.github.io/HomeKnob/). |
 | [ioBroker.homeknob](https://github.com/OpenKnobDisplay/ioBroker.homeknob) | ioBroker adapter that connects HomeKnob with your devices. |
-| [KnobOS](https://github.com/OpenKnobDisplay/KnobOS) | Several apps in one firmware, switched with the side button (in progress). |
+| [KnobOS](https://github.com/OpenKnobDisplay/KnobOS) | Several apps in one firmware, switched with the side button: SoKnob and HomeKnob on one device. Install it with the [web flasher](https://openknobdisplay.github.io/KnobOS/). |
 | [KnobCore](https://github.com/OpenKnobDisplay/KnobCore) | Shared core: board support, user interface, Wi-Fi setup and updates. |
 
 ## Good to know
