@@ -5,13 +5,13 @@ rotary ring, touch and battery. Everything runs in your local network, without a
 
 ## Projects
 
-| Project | What it does |
-|---|---|
-| [SoKnob](https://github.com/OpenKnobDisplay/SoKnob) | Remote for Sonos speakers. Install it with the [web flasher](https://openknobdisplay.github.io/SoKnob/). |
-| [HomeKnob](https://github.com/OpenKnobDisplay/HomeKnob) | Smart home control: lights, blinds, heating, scenes, energy and meters. Install it with the [web flasher](https://openknobdisplay.github.io/HomeKnob/). |
-| [ioBroker.homeknob](https://github.com/OpenKnobDisplay/ioBroker.homeknob) | ioBroker adapter that connects HomeKnob with your devices. |
-| [KnobOS](https://github.com/OpenKnobDisplay/KnobOS) | Several apps in one firmware, switched with the side button: SoKnob and HomeKnob on one device. Install it with the [web flasher](https://openknobdisplay.github.io/KnobOS/). |
-| [KnobCore](https://github.com/OpenKnobDisplay/KnobCore) | Shared core: board support, user interface, Wi-Fi setup and updates. |
+| Project | What it does | Latest release | Install |
+|---|---|---|---|
+| [KnobOS](https://github.com/OpenKnobDisplay/KnobOS) | Several apps in one firmware, switched with the side button: SoKnob and HomeKnob on one device. | [![Release](https://img.shields.io/github/v/release/OpenKnobDisplay/KnobOS?color=2ea44f&label=)](https://github.com/OpenKnobDisplay/KnobOS/releases/latest) ![Date](https://img.shields.io/github/release-date/OpenKnobDisplay/KnobOS?color=555&label=) | [Web flasher](https://openknobdisplay.github.io/KnobOS/) |
+| [SoKnob](https://github.com/OpenKnobDisplay/SoKnob) | Remote for Sonos speakers. | [![Release](https://img.shields.io/github/v/release/OpenKnobDisplay/SoKnob?color=2ea44f&label=)](https://github.com/OpenKnobDisplay/SoKnob/releases/latest) ![Date](https://img.shields.io/github/release-date/OpenKnobDisplay/SoKnob?color=555&label=) | [Web flasher](https://openknobdisplay.github.io/SoKnob/) |
+| [HomeKnob](https://github.com/OpenKnobDisplay/HomeKnob) | Smart home control: lights, blinds, heating, scenes, energy and meters. | [![Release](https://img.shields.io/github/v/release/OpenKnobDisplay/HomeKnob?color=2ea44f&label=)](https://github.com/OpenKnobDisplay/HomeKnob/releases/latest) ![Date](https://img.shields.io/github/release-date/OpenKnobDisplay/HomeKnob?color=555&label=) | [Web flasher](https://openknobdisplay.github.io/HomeKnob/) |
+| [ioBroker.homeknob](https://github.com/OpenKnobDisplay/ioBroker.homeknob) | ioBroker adapter that connects HomeKnob with your devices. | [![npm](https://img.shields.io/npm/v/iobroker.homeknob?color=2ea44f&label=)](https://www.npmjs.com/package/iobroker.homeknob) ![Date](https://img.shields.io/github/release-date/OpenKnobDisplay/ioBroker.homeknob?color=555&label=) | [npm](https://www.npmjs.com/package/iobroker.homeknob) |
+| [KnobCore](https://github.com/OpenKnobDisplay/KnobCore) | Shared core: board support, user interface, Wi-Fi setup and updates. | – | part of the firmware |
 
 ## Good to know
 
